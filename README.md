@@ -14,7 +14,7 @@ Keeps a rooted LG webOS TV's sound on your soundbar. When the TV switches Sound 
 
 ## Install
 
-1. In **Homebrew Channel → Settings → Add repository**, add the [catalog](https://raw.githubusercontent.com/vibribbonee/webos-homebrew-catalog/main/repo.json) and install **ARC Guard**. Or get the IPK from [Releases](https://github.com/vibribbonee/arcguard/releases/latest).
+1. In **Homebrew Channel → Settings → Add repository**, add the [catalog](https://raw.githubusercontent.com/oddgadgets/webos-homebrew-catalog/main/repo.json) and install **ARC Guard**. Or get the IPK from [Releases](https://github.com/oddgadgets/arcguard/releases/latest).
 2. Open ARC Guard and press OK on **Set up**. It keeps the output you use now.
 
 Up and Down pick a setting, Left and Right change it. Changes save on their own.

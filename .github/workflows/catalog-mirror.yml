@@ -1,6 +1,6 @@
 name: Mirror catalog
 
-# repo.json moved to vibribbonee/webos-homebrew-catalog. TVs that still use this
+# repo.json moved to oddgadgets/webos-homebrew-catalog. TVs that still use this
 # repository's URL keep receiving updates through this hourly copy.
 on:
   schedule:
@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v6
       - name: Copy the current catalog
         run: |
-          curl -fsSL https://raw.githubusercontent.com/vibribbonee/webos-homebrew-catalog/main/repo.json -o repo.json.new
+          curl -fsSL https://raw.githubusercontent.com/oddgadgets/webos-homebrew-catalog/main/repo.json -o repo.json.new
           python3 -c "import json; d = json.load(open('repo.json.new')); assert d['packages']"
           mv repo.json.new repo.json
           git diff --quiet repo.json && exit 0
