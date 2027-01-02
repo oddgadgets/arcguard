@@ -1,10 +1,10 @@
 name: Mirror catalog
 
 # repo.json moved to oddgadgets/webos-homebrew-catalog. TVs that still use this
-# repository's URL keep receiving updates through this hourly copy.
+# repository's URL keep receiving updates through this copy, made every 15 minutes.
 on:
   schedule:
-    - cron: "47 * * * *"
+    - cron: "12,27,42,57 * * * *"  # 10 minutes after each catalog run
   workflow_dispatch:
 
 permissions:
